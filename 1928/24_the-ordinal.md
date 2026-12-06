@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Ordinal_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1550"
   carried_forward:
     - edition: "1550"
-      ref: "[[../1550/ordinal]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/ordinal]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/ordinal]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/ordinal]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[ordinal]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/ordinal]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: "The Ordinal predates the Book of Common Prayer itself by one year — Cranmer produced the first English ordination rites in 1550 under Edward VI. The American church adopted its revised Ordinal in General Convention, September 1792. The Preface — from the Apostles' time there have been these Orders of Ministers — is the foundational Anglican statement on apostolic succession and historic episcopate. Contains three complete rites: Making of Deacons, Ordering of Priests, Consecration of Bishops. The Veni, Creator Spiritus (Come, Holy Ghost, our souls inspire) is appointed at the ordination of priests and consecration of bishops — Cranmer's translation of the 9th-century Latin hymn, carried unchanged through every revision. The charge to bishops (Be to the flock of Christ a shepherd, not a wolf) is among the most striking pastoral charges in the entire prayer book tradition."
@@ -69,9 +69,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/ordinal-hymnody]]"
-  notes: "Veni Creator Spiritus appointed at ordination of priests and consecration of bishops. Hymnal 1982 #503, #504."
 parallel_editions: []
 superseded_by:
 supersedes:

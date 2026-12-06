@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Catechism_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/27_catechism]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/27_catechism]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/Catechism_1662.htm
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/27_catechism]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/Catechism_1789.htm
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/27_catechism]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/Catechism_1892.htm
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[27_catechism]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/27_catechism]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: One of the foundational documents of Anglican formation, present in the BCP since 1549. The structure — Name and Baptism, Apostles' Creed, Ten Commandments, Lord's Prayer, Two Sacraments — defines the core content of Christian formation as Anglicanism understands it. The answer on sacraments — Two only, as generally necessary to salvation — is one of the most theologically precise and identity-defining statements in the entire prayer book, distinguishing Anglican practice from Rome's seven sacraments while affirming the full sacramental reality of Baptism and Eucharist. The duty to neighbour answer remains one of the most complete summaries of Christian ethics in catechetical form.
@@ -68,9 +68,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

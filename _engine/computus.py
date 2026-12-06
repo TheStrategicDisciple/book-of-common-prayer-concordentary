@@ -636,8 +636,6 @@ def describe_day(date: datetime.date) -> str:
 
     if pos['name_1928']:
         lines.append(f"**1928:** {pos['name_1928']}")
-    if pos['name_1979']:
-        lines.append(f"**1979:** {pos['name_1979']}")
 
     lines.append('')
 

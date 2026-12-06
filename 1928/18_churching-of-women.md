@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Misc_Pastoral_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/18_churching-of-women]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/18_churching-of-women]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/18_churching-of-women]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/18_churching-of-women]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[18_churching-of-women]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/18_churching-of-women]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The Churching of Women traces to pre-Reformation purification rites but Cranmer deliberately reframed it as thanksgiving rather than purification — a theologically significant shift. The 1928 BCP retains this thanksgiving character. Psalm 116 (Dilexi quoniam) is appointed as a canticle of deliverance, echoing Hannah's song after Samuel's birth. The offering at churching for 'distressed women in child-bed' is a notable rubric of practical charity embedded in liturgy.
@@ -65,9 +65,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

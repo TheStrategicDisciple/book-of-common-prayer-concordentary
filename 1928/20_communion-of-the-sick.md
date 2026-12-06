@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Misc_Pastoral_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/20_communion-of-sick]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/20_communion-of-sick]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/20_communion-of-sick]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/20_communion-of-sick]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[20_communion-of-sick]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/20_communion-of-sick]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The Communion of the Sick provides for the celebration of the Eucharist at the bedside when the sick person cannot attend church. Two complete sets of Collect, Epistle, and Gospel are provided. The shortened emergency form — Confession, Absolution, Sursum Corda through Sanctus, Prayer of Consecration, Prayer of Humble Access, Communion, Lord's Prayer, Blessing — is a remarkable compression of the entire eucharistic rite. The final rubric on spiritual communion for those unable to receive sacramentally reflects classic Anglican eucharistic theology.
@@ -66,9 +66,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

@@ -9,8 +9,8 @@ source_url: "http://justus.anglican.org/resources/bcp/1928/MP_1928.htm"
 transcriber_original: "John Goodwin, Michael Bushnell, and others — ASCII, 1993"
 transcriber: "Charles Wohlers, Satucket Software"
 markdown_curation: "Alex Nutting, Liturgic Labs"
-license: CC BY-NC-SA 4.0
-license_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: "Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software"
 converted_at_utc: "2026-05-23T00:00:00Z"
 
@@ -18,37 +18,37 @@ provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1552"
-      ref: "[[../1552/01_morning-prayer]]"
+      ref: null
       ref_interim: null
-      status: "planned"
+      status: external
     - edition: "1559"
-      ref: "[[../1559/01_morning-prayer]]"
+      ref: null
       ref_interim: null
-      status: "planned"
+      status: external
     - edition: "1604"
-      ref: "[[../1604/01_morning-prayer]]"
+      ref: null
       ref_interim: null
-      status: "planned"
+      status: external
     - edition: "1662"
-      ref: "[[../1662/01_morning-prayer]]"
+      ref: null
       ref_interim: "http://justus.anglican.org/resources/bcp/1662/MorningPrayer_1662.htm"
-      status: "planned"
+      status: external
     - edition: "1789"
-      ref: "[[../1789/01_morning-prayer]]"
+      ref: null
       ref_interim: "http://justus.anglican.org/resources/bcp/1789/MorningPrayer_1789.htm"
-      status: "planned"
+      status: external
     - edition: "1892"
-      ref: "[[../1892/01_morning-prayer]]"
+      ref: null
       ref_interim: "http://justus.anglican.org/resources/bcp/1892/MorningPrayer_1892.htm"
-      status: "planned"
+      status: external
     - edition: "1928"
       ref: "[[01_morning-prayer]]"
       ref_interim: null
       status: "complete"
     - edition: "1979"
-      ref: "[[../1979/01_morning-prayer]]"
+      ref: null
       ref_interim: null
-      status: "pending-copyright"
+      status: external
   modified_in: "1928"
   dropped_in: null
   notes: "Traces to Cranmer's 1549 BCP, consolidating Matins, Lauds, and Prime into a single daily rite in the vernacular. The 1928 revision modified several rubrics from the 1892 BCP."
@@ -83,9 +83,6 @@ language_variant: early-modern
 audio_url: null
 music_notation: null
 
-hymnody:
-  companion: "[[_hymnody/morning-prayer-hymnody]]"
-  notes: ""
 
 parallel_editions: []
 superseded_by: null

@@ -8,33 +8,33 @@ source_url: http://justus.anglican.org/resources/bcp/1928/BCP_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1662"
-      ref: "[[../1662/02_concerning-the-service]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/02_concerning-the-service]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/02_concerning-the-service]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[02 Completed/1928 Rectified/02 Concerning The Service]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/02_concerning-the-service]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1945"
   dropped_in:
   notes: This file presents the 1945 revision of the rubrics governing the Use of the Psalter and Lectionary. The 1928 original used a monthly Psalter rotation and a simpler lectionary. The 1945 revision replaced these with an expanded Sunday lectionary and revised Psalm tables. Both versions are canonical to different periods of 1928 BCP use. The 1928 original rubric text is preserved separately.
@@ -61,9 +61,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

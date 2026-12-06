@@ -8,8 +8,8 @@ source_url: http://justus.anglican.org/resources/bcp/1928/BCP_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
@@ -20,9 +20,9 @@ provenance:
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/04_lectionary-christian-year]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in:
   dropped_in:
   notes: This is the 1928 lectionary, replaced by the extensively revised 1945 lectionary. The 1945 revision changed lesson assignments across most of the church year. Both versions were in use during the 1928 BCP era. Charles Wohlers omitted these tables from his digitization as too complex for WordPerfect. This is the first complete structured digital edition of the 1928 Table of Lessons.
@@ -51,9 +51,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by: "[[04_lectionary-christian-year-1945]]"
 supersedes:
@@ -75,9 +72,7 @@ review_notes: "revision: \"1945\"\r
 
   \        Lectionary_1928.wpd (Charles Wohlers, Satucket Software) and is \r
 
-  \        preserved for future scholarly comparison as a planned addition to \r
-
-  \        the Concordentary. The psalm tables in 03_psalms-and-lessons-tables.md \r
+  \        not reproduced here. The psalm tables in 03_psalms-and-lessons-tables.md \r
 
   \        likewise reflect the 1945 revision — both files are internally consistent.\""
 ---

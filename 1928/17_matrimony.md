@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Marriage_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs Studio
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/17_matrimony]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/17_matrimony]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/Marriage_1662.htm
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/17_matrimony]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/Marriage_1789.htm
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/17_matrimony]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/Marriage_1892.htm
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[17_matrimony]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/17_matrimony]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: Cranmer's marriage rite drew primarily on the Sarum Manual rather than the medieval Mass liturgy, grounding marriage in the parish rather than the altar. The opening exhortation — dearly beloved, we are gathered together — is among the most recognizable sentences in the English language, carried essentially unchanged from 1549 through 1928. The American editions added the rubric deferring to civil law in each State regarding banns and licence, reflecting the constitutional separation of church and state. The vows — for better for worse, for richer for poorer — are Cranmer's own English, not translated from Latin.
@@ -66,9 +66,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/matrimony-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

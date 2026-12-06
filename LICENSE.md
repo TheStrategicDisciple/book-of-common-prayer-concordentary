@@ -15,8 +15,8 @@
 
 ## Part I — BCP Source Text
 
-The liturgical text of the Book of Common Prayer (1662, 1789, 1892, 1928
-editions) digitized in this repository derives from the transcription work
+The liturgical text of the 1928 Book of Common Prayer digitized in this
+repository derives from the transcription work
 of Charles Wohlers, Satucket Software. That text is redistributed here
 under his original terms, reproduced verbatim below and preserved intact
 in every source file to which it applies.
@@ -40,13 +40,8 @@ in every source file to which it applies.
 > chadwohl@satucket.com
 > http://satucket.com
 
-The underlying BCP editions (1662, 1789, 1892, 1928) are in the public
+The underlying text of the 1928 Book of Common Prayer is in the public
 domain in the United States.
-
-**The 1979 Book of Common Prayer** is under copyright held by The Episcopal
-Church. Where the 1979 text is displayed in the Concordentary interface,
-it is displayed for educational and reference purposes only under fair
-use principles.
 
 ---
 
@@ -70,9 +65,8 @@ sublicensed, or used in any form without explicit written permission.
 
 | Material | License | Commercial use |
 |---|---|---|
-| BCP text (1662–1928) | Wohlers original terms | No fee for text redistribution |
+| BCP text (1928) | Wohlers original terms | No fee for text redistribution |
 | All other original works | All Rights Reserved | No — written permission required |
-| BCP text (1979) | © The Episcopal Church | Display only — educational/fair use |
 
 ---
 
@@ -86,12 +80,15 @@ This project stands on the following chain of digitization work:
    WordPerfect transcriptions. Maintained at justus.anglican.org.
    The upstream source for this project. Original header reproduced
    above and preserved in all source files.
-3. **2026–** — Alex Nutting, The Strategic Disciple LLC / Liturgic Labs
+3. **2025–** — Alex Nutting, The Strategic Disciple LLC / Liturgic Labs
    Studio. Structured Markdown conversion, YAML provenance schema,
-   cross-edition apparatus, calendar engine, and derivative tools.
+   calendar engine, and derivative tools.
    This project.
 
 Any use of this material must preserve this attribution chain.
+
+Where a file's frontmatter names a different license, this LICENSE.md
+governs.
 
 ---
 
@@ -102,5 +99,5 @@ The Strategic Disciple LLC / Liturgic Labs Studio
 thestrategicdisciple@gmail.com
 https://concordentary.org
 
-*This license was last reviewed August 2026. It is subject to revision
+*This license was last reviewed December 2026. It is subject to revision
 as the project develops.*

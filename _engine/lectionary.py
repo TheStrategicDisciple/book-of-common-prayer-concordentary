@@ -10,8 +10,7 @@ SOURCE
     04_lectionary-christian-year.md (1945 revision)
     The 1945 revision changed lesson assignments across most of the church
     year and is the version found in most physical copies of the 1928 BCP.
-    The original 1928 assignments are preserved in a separate file for
-    future scholarly comparison.
+    The original 1928 assignments are not reproduced in this repository.
 
 KNOWN LIMITATIONS
     - Sundays after Trinity: the 1928 lectionary does not appoint specific

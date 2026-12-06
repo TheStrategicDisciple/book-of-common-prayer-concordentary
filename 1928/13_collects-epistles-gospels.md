@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/CollectsEpistlesGospel
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs Studio
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-26T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/13_collects-epistles-gospels]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/13_collects-epistles-gospels]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/13_collects-epistles-gospels]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/13_collects-epistles-gospels]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[13_collects-epistles-gospels]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/13_collects-epistles-gospels]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The Collects, Epistles, and Gospels constitute the largest single section of the 1928 BCP, covering the complete Proper for every Sunday and feast day across the liturgical year. The collects are the distilled theological inheritance of the Western church — Cranmer translated the majority from Latin sarum sources, compressing centuries of liturgical tradition into single-sentence prayers of remarkable precision. Charles Wohlers produced a detailed four-part comparative apparatus documenting changes between the 1789, 1892, and 1928 editions — including the addition of ADVENT SEASON and CHRISTMASTIDE as seasonal headings in 1928, the addition of A Saint's Day propers in 1928, and numerous minor textual revisions. That apparatus is preserved at justus.anglican.org and referenced in critical_notes_url below.
@@ -72,9 +72,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/propers-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

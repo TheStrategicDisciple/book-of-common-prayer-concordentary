@@ -8,33 +8,33 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Prayers_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1662"
   carried_forward:
     - edition: "1662"
-      ref: "[[../1662/03_prayers-and-thanksgivings]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/03_prayers-and-thanksgivings]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/03_prayers-and-thanksgivings]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[03_prayers-and-thanksgivings]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/03_prayers-and-thanksgivings]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: A mixed collection. Several prayers trace to the 1662 BCP. Others are American additions — notably the prayers for Congress, State Legislature, Courts of Justice, Army, Navy, and Memorial Days, which reflect the distinct civic theology of the American church. The 1928 revision expanded and reorganized this section considerably from the 1892 BCP.
@@ -66,9 +66,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

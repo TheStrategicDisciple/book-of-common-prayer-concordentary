@@ -8,41 +8,41 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Psalms_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-26T00:00:00Z
 provenance:
   first_appeared: "1535"
   carried_forward:
     - edition: "1539"
-      ref: "[[../1539/psalter]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1549"
-      ref: "[[../1549/psalter]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/psalter]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[Batch/RAW/BCP_1789/Psalter]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/psalter]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[23_psalter]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/psalter]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: "The Coverdale Psalter — Miles Coverdale's 1535 translation, incorporated into the Great Bible of 1539 and adopted for liturgical use from Cranmer's 1549 BCP. The 1928 BCP uses Coverdale throughout, NOT the King James Version. Charles Wohlers produced a detailed verse-level comparative apparatus documenting American Psalter changes from 1789 through 1928 — approximately 218 annotations across all 150 psalms noting exact word substitutions, punctuation changes, and the year of each revision. Notable patterns: 'leasing' → 'falsehood' and 'lies' (1790); 'always' → 'alway' (1790, 1892); punctuation additions in 1928; several phrases changed 'until 1928'; 'leasing' retained in the English BCP. The word 'heathen' appears with a note 'until 1928' suggesting a 1928 substitution. Verse-level apparatus preserved at justus.anglican.org — see critical apparatus URLs below. The 30-day rotation assigning psalms to morning and evening of each day traces to Cranmer's 1549 arrangement. This is the first complete structured Markdown edition of the Coverdale Psalter."
@@ -76,9 +76,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

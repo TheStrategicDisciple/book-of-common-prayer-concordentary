@@ -8,29 +8,29 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Penitential_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1789"
   carried_forward:
     - edition: "1789"
-      ref: "[[../1789/11_penitential-office]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/Penitential_1789.htm
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/11_penitential-office]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/Penitential_1892.htm
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[11_penitential-office]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/11_penitential-office]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The Penitential Office is the American prayer book's adaptation of the English 1662 Commination service, which itself drew on earlier penitential forms. The American church dropped the Commination's more severe language of cursing and retained the penitential core. The 1928 revision shaped the current form. Centers on Psalm 51 (Miserere mei), the great penitential psalm, appointed here as the anchor of the Ash Wednesday liturgy. The closing Aaronic Blessing (Numbers 6:24-26) is a distinctive touch — ending the penitential office with benediction.
@@ -59,9 +59,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/ash-wednesday-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

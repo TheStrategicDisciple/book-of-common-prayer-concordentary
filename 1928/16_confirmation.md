@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Instruction_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/16_confirmation]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/16_confirmation]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/Confirmation_1662.htm
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/16_confirmation]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/Confirmation_1789.htm
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/16_confirmation]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/Confirmation_1892.htm
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[16_confirmation]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/16_confirmation]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: Confirmation is reserved to the Bishop in the Anglican tradition, reflecting the historic understanding that the bishop is the minister of the fullness of the Spirit. The rite requires that no person be admitted to Holy Communion until confirmed or ready and desirous of confirmation — a discipline that defined Anglican parish life for centuries. Cranmer's 1549 rite drew on medieval confirmation forms, retaining the laying on of hands while removing chrism. The final rubric restricting communion to the confirmed is theologically and pastorally significant.
@@ -66,9 +66,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/confirmation-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

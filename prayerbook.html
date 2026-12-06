@@ -442,11 +442,7 @@
         <p class="site-wordmark">The Concordentary — The Book of Common Prayer</p>
         <div class="edition-switcher">
           <span class="edition-switcher-label">Edition</span>
-          <button class="edition-btn unavailable" title="Coming soon">1662</button>
-          <button class="edition-btn unavailable" title="Coming soon">1789</button>
-          <button class="edition-btn unavailable" title="Coming soon">1892</button>
           <button class="edition-btn active" data-edition="1928" id="btn-1928">1928</button>
-          <button class="edition-btn unavailable" title="Pending copyright">1979</button>
         </div>
       </div>
       <a class="back-link" href="today-updated.html">← <span>Daily Office</span></a>
@@ -486,7 +482,6 @@
         <p>The full text of the 1928 BCP is available here, rendered from the
           <a href="https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary"
              target="_blank" rel="noopener" style="color:var(--accent);">Concordentary repository</a>.
-          Additional editions will appear in the switcher above as they come online.
         </p>
       </div>
 
@@ -505,7 +500,7 @@
   <p>
     The Concordentary · BCP 1928 (PECUSA) · Engine: computus.py, TABLE I &amp; TABLE II ·
     <a href="https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary"
-       target="_blank" rel="noopener">GitHub</a> · CC BY-NC-SA 4.0
+       target="_blank" rel="noopener">GitHub</a> · See LICENSE
   </p>
   <p style="margin-top:0.4rem;">
     © 2026 Alex Nutting, The Strategic Disciple LLC. All rights reserved. ·
@@ -813,7 +808,7 @@
 
     const params = new URLSearchParams(window.location.search);
     const edParam = params.get('edition');
-    if (edParam && edParam !== '1979') {
+    if (edParam === '1928') {
       currentEdition = edParam;
       document.querySelectorAll('.edition-btn:not(.unavailable)').forEach(b => {
         b.classList.toggle('active', b.dataset.edition === edParam);

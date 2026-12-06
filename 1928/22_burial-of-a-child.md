@@ -8,29 +8,29 @@ source_url: http://justus.anglican.org/resources/bcp/1928/burial_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1789"
   carried_forward:
     - edition: "1789"
-      ref: "[[../1789/22_burial-of-child]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/22_burial-of-child]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[22_burial-of-child]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/22_burial-of-child]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: A separate and distinct rite for the burial of children, absent from the 1662 BCP but present in American editions from 1789 onward. The psalm selection is deliberate and pastoral — Psalm 23 (the LORD is my shepherd) and Psalm 121 (I will lift up mine eyes) chosen for comfort rather than penitence. The Matthew 18 lesson (Suffer the little children) anchors the rite theologically. The committal replaces the adult phrase with the Aaronic blessing applied personally to the child. The rite reflects the American church's pastoral sensitivity to the grief of parents — one of the most beautiful and tender offices in the entire prayer book.
@@ -60,9 +60,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/burial-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

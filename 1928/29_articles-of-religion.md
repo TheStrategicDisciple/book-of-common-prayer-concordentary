@@ -8,33 +8,33 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Articles_Religion_1928
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1563"
   carried_forward:
     - edition: "1662"
-      ref: "[[../1662/29_articles-of-religion]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/29_articles-of-religion]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/Articles_1789.htm
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/29_articles-of-religion]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/Articles_1892.htm
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[29_articles-of-religion]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/29_articles-of-religion]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1801"
   dropped_in:
   notes: "The Thirty-Nine Articles of Religion derive from Cranmer's Forty-Two Articles of 1553, revised to thirty-nine under Elizabeth I in 1563. The American church adopted a modified version in Convention on September 12, 1801 — not appearing in printed Prayer Books until after about 1808. In the 1789 BCP they were placed between the Psalter and the Ordinal; in the 1892 and 1928 Books they were moved to the very end of the Book. The 1789 and 1892 editions add 'ART.' before every article title and generally italicize personal and place names — both absent in the 1928. The note for Article XXI (Of the Authority of General Councils) appears as a footnote in the 1789 and 1892 Books. The American Articles dropped or modified articles incompatible with a republic — most notably Article XXXVII on the authority of Civil Magistrates over the Church. [Source: Charles Wohlers, justus.anglican.org comparative apparatus]"
@@ -62,9 +62,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

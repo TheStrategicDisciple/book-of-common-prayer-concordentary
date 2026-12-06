@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Baptism_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/14_baptism]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/14_baptism]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/Baptism_1662.htm
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/14_baptism]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/Baptism_1789.htm
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/14_baptism]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/Baptism_1892.htm
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[14_baptism]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/14_baptism]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: One of the most significant structural changes in the 1928 revision — the three previously separate rites (Public Baptism of Infants, Private Baptism of those in Extremis, and Baptism of Adults) were combined into a single unified office. This file contains all three forms, including the emergency form for private baptism and the provision for conditional baptism. The admission of parents as sponsors is an American addition. The 1928 rite draws directly from Cranmer's 1549 form, which consolidated multiple Sarum baptismal rites into one vernacular service.
@@ -69,9 +69,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/baptism-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

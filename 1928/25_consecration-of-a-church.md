@@ -8,29 +8,29 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Consecration_church_19
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1789"
   carried_forward:
     - edition: "1789"
-      ref: "[[../1789/24_consecration-of-church]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/24_consecration-of-church]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[24_consecration-of-church]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/24_consecration-of-church]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The Consecration of a Church is an episcopal rite — only the Bishop may perform it. A Sentence of Consecration, a legal document, is presented and laid on the Communion Table as the act of legal dedication. The rite is a distinctly American development, not present in the 1662 BCP. The opening procession with Psalm 24 (The earth is the LORD's) and the Gospel of the cleansing of the temple (John 2) together make a precise theological statement — the space belongs to God, not to commerce or human convenience, and Christ himself is the one who enforces that claim.
@@ -58,9 +58,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/consecration-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

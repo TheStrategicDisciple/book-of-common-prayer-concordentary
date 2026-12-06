@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/HC_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/12_holy-communion]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/12_holy-communion]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/Communion_1662.htm
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/12_holy-communion]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/Communion_1789.htm
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/12_holy-communion]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/Communion_1892.htm
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[12_holy-communion]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/12_holy-communion]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The central sacramental rite of the prayer book tradition. Cranmer's 1549 service drew on the Sarum Mass, Luther's German Mass, and the Reformed tradition. The 1928 revision was theologically significant — it restored the Lord's Prayer and the Prayer of Humble Access to the position they held in the 1549 BCP, after they had been moved in later revisions. The Decalogue, present since 1552, may be omitted provided it is said at least one Sunday per month. The Collect for Purity opening the service is a translation of a pre-Communion prayer from the Sarum Use, approximately 900 years old.
@@ -70,9 +70,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/holy-communion-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

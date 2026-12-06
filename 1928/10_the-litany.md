@@ -8,37 +8,37 @@ source_url: http://justus.anglican.org/resources/bcp/1928/Litany_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1544"
   carried_forward:
     - edition: "1549"
-      ref: "[[../1549/10_litany]]"
+      ref: null
       ref_interim:
-      status: planned
+      status: external
     - edition: "1662"
-      ref: "[[../1662/10_litany]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/Litany_1662.htm
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/10_litany]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/Litany_1789.htm
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/10_litany]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/Litany_1892.htm
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[10_litany]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/10_litany]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The Litany is the oldest surviving element of the Book of Common Prayer, predating the first BCP by five years. Cranmer composed it in English in 1544 during Henry VIII's war with France, originally for use in processions. It draws on the ancient litanic forms of the Western church, the Sarum Use, and Luther's German Litany of 1529. It entered the 1549 BCP essentially unchanged and has been carried forward through every revision. The 1928 revision added 'by air' to the intercession for travellers, reflecting the new age of flight.
@@ -66,9 +66,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion: "[[_hymnody/litany-hymnody]]"
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

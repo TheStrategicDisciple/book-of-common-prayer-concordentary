@@ -2,7 +2,6 @@
 
 ## Advent — Violet
 **1928:** Second Sunday in Advent
-**1979:** Advent 2
 
 
 ### Psalms

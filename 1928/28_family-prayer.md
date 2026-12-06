@@ -8,29 +8,29 @@ source_url: http://justus.anglican.org/resources/bcp/1928/family_prayer_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1789"
   carried_forward:
     - edition: "1789"
-      ref: "[[../1789/28_family-prayer]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/28_family-prayer]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[28_family-prayer]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/28_family-prayer]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The domestic prayer tradition — the prayer book brought into the household. Forms of Prayer to be used in Families is a distinctly American development, reflecting the pietistic strain of the colonial church and the tradition of household worship that predated regular Sunday attendance for many. Contains Morning Prayer, Evening Prayer, and a rich collection of prayers for specific circumstances and concerns. The prayers here are notably more intimate in register than the public liturgy, addressing poverty, suffering, labour, and the needs of ordinary daily life with directness. This section embodies the prayer book's aspiration to form not just the congregation but the household.
@@ -58,9 +58,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

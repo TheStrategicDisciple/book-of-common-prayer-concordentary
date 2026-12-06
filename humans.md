@@ -63,7 +63,7 @@ John Goodwin & Michael Bushnell — ASCII transcription (1993)
   ↓
 Charles Wohlers — WordPerfect / HTML digitization (1996–2026)
   ↓
-Alex Nutting — Markdown conversion, schema, engine (2026)
+Alex Nutting — Markdown conversion, schema, engine (2025–)
   ↓
 You — reading this now
 ```
@@ -75,10 +75,8 @@ You — reading this now
 - Plain Markdown
 - Python
 - Git
-- A physical 1892 Book of Common Prayer inscribed *"To Mabel with love, Cat. 9/21/22", 1928, 1945, 1979, and a facsimile copy of the 1700s.*
+- Physical copies of the 1928 Book of Common Prayer, for checking the text against the page
 - Patience
-
----
 
 ---
 
@@ -101,4 +99,4 @@ That is the standard this project holds itself to.
 
 ---
 
-*Last updated: August 2026*
+*Last updated: December 2026*

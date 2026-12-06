@@ -8,8 +8,8 @@ source_url: http://justus.anglican.org/resources/bcp/1928/BCP_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
@@ -20,9 +20,9 @@ provenance:
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/03_psalms-and-lessons-tables]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1945"
   dropped_in:
   notes: The Proper Psalms and Sunday Psalm tables were substantially revised in 1945. This file presents the 1945 revision as incorporated into later printings of the 1928 BCP. Charles Wohlers omitted these tables from his digitization as too complex to reproduce in WordPerfect. This is the first complete structured digital edition of these tables.
@@ -50,9 +50,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:

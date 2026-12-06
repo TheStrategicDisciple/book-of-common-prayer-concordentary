@@ -8,33 +8,33 @@ source_url: http://justus.anglican.org/resources/bcp/1928/BCP_1928.htm
 transcriber_original: John Goodwin, Michael Bushnell, and others — ASCII, 1993
 transcriber: Charles Wohlers, Satucket Software
 markdown_curation: Alex Nutting, Liturgic Labs
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+license: "See LICENSE"
+license_url: "https://github.com/TheStrategicDisciple/book-of-common-prayer-concordentary/blob/main/LICENSE.md"
 source_terms: Non-commercial redistribution permitted with header intact — Charles Wohlers, Satucket Software
 converted_at_utc: 2026-05-23T00:00:00Z
 provenance:
   first_appeared: "1549"
   carried_forward:
     - edition: "1662"
-      ref: "[[../1662/04_calendar]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1662/
-      status: planned
+      status: external
     - edition: "1789"
-      ref: "[[../1789/04_calendar]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1789/
-      status: planned
+      status: external
     - edition: "1892"
-      ref: "[[../1892/04_calendar]]"
+      ref: null
       ref_interim: http://justus.anglican.org/resources/bcp/1892/
-      status: planned
+      status: external
     - edition: "1928"
       ref: "[[03 Data Archive/BCPs/BCP_1928/05 Calendar]]"
       ref_interim:
       status: complete
     - edition: "1979"
-      ref: "[[../1979/04_calendar]]"
+      ref: null
       ref_interim:
-      status: pending-copyright
+      status: external
   modified_in: "1928"
   dropped_in:
   notes: The perpetual calendar of fixed feasts with Dominical Letters and Golden Numbers for calculating Easter. The letters A-G cycle through the year; the Sunday Letter for any year determines which days fall on Sunday. Golden Numbers (1-19, the 19-year Metonic cycle) appear beside certain days in March and April to mark when the Paschal Full Moon falls for Easter calculation. Charles Wohlers omitted the calendar tables from his digitization. This is the first complete structured digital edition.
@@ -61,9 +61,6 @@ language: en
 language_variant: early-modern
 audio_url:
 music_notation:
-hymnody:
-  companion:
-  notes: ""
 parallel_editions: []
 superseded_by:
 supersedes:
